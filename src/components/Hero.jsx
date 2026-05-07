@@ -1,9 +1,11 @@
 function Hero() {
   return (
     <section className="hero">
-      <h2>Showcasing Creative Excellence</h2>
+      <h2>We Build Creative Digital Experiences</h2>
+
       <p>
-        Explore our latest projects and discover innovative creative solutions.
+        Discover innovative branding, photography, marketing, and web design
+        projects crafted for modern businesses and creators.
       </p>
     </section>
   );
